@@ -1,0 +1,5 @@
+We are looking for a Data Science Intern with experience in Python, machine learning,
+and data analysis. The ideal candidate should know pandas, numpy, scikit-learn,
+and have experience with SQL and data visualization using matplotlib or tableau.
+Knowledge of NLP and deep learning is a plus. Strong communication and teamwork skills required.
+Experience with Git, Docker, and cloud platforms like AWS or Azure is preferred.

@@ -1,0 +1,13 @@
+rank,name,score,skills_found,skills_missing
+1,HR_11480899,0.4089,"communication, leadership","aws, azure, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+2,HR_29149998,0.3674,"aws, communication, leadership","azure, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+3,HR_11847784,0.367,"aws, communication, excel, leadership","azure, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+4,HR_33176873,0.3599,"excel, leadership","aws, azure, communication, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+5,HR_17812897,0.3589,"aws, excel, leadership, teamwork","azure, communication, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau"
+6,HR_15375009,0.3494,"aws, communication","azure, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+7,HR_11592605,0.3295,excel,"aws, azure, communication, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+8,HR_22323967,0.3293,"communication, git","aws, azure, data analysis, deep learning, docker, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+9,HR_27018550,0.3132,"communication, excel","aws, azure, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+10,HR_25824789,0.3034,leadership,"aws, azure, communication, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+11,HR_32896934,0.2944,aws,"azure, communication, data analysis, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
+12,HR_16852973,0.2915,"aws, data analysis, leadership, statistics","azure, communication, deep learning, docker, git, machine learning, nlp, numpy, pandas, python, scikit-learn, sql, tableau, teamwork"
